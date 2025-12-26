@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "login": "Login",
+    "signup": "Sign up"
+  },
+  "hero": {
+    "slide1": {
+      "title": "Premium Airpods",
+      "subtitle": "Discover premium quality audio with our latest collection of AirPods. Experience crystal clear sound and comfort."
+    },
+    "slide2": {
+      "title": "New Collection",
+      "subtitle": "Explore our newest arrivals featuring cutting-edge technology and exceptional design for the modern lifestyle."
+    },
+    "slide3": {
+      "title": "Limited Edition",
+      "subtitle": "Get exclusive access to our limited edition products. Don't miss out on these unique finds."
+    },
+    "shopNow": "Shop Now"
+  },
+  "footer": {
+    "siteMap": {
+      "title": "SITE MAP",
+      "home": "Home",
+      "products": "Products",
+      "aboutUs": "About Us",
+      "account": "Account"
+    },
+    "customerCare": {
+      "title": "CUSTOMER CARE",
+      "helpCenter": "Help Center",
+      "howToBuy": "How to Buy",
+      "corporate": "Corporate & Bulk Purchasings",
+      "returns": "Returns & Refunds"
+    },
+    "contactUs": {
+      "title": "CONTACT US",
+      "email": "bittolk@gmail.com",
+      "phone": "+94760408817",
+      "address": "614/4,Pahathgama,\nHanwella."
+    },
+    "payment": {
+      "title": "PAYMENT METHODS"
+    },
+    "legal": {
+      "copyright": "©Brito Power",
+      "cookiePolicy": "Cookie Policy",
+      "cookieSettings": "Cookie settings"
+    }
+  },
+  "newsletter": {
+    "title": "Subscribe to Our Newsletter",
+    "subtitle": "Get the latest updates and exclusive offers",
+    "emailPlaceholder": "Enter your email",
+    "subscribe": "Subscribe"
+  },
+  "products": {
+    "bestSelling": "Best Selling",
+    "products": "Products",
+    "discount": "Enjoy Up To 50% Off",
+    "card": {
+      "off": "20% OFF"
+    },
+    "names": {
+      "Airpods Pro": "Airpods Pro",
+      "Airpods Max": "Airpods Max",
+      "Airpods 3": "Airpods 3",
+      "Airpods 2": "Airpods 2",
+      "JBL Tune 510BT": "JBL Tune 510BT",
+      "JBL Tune 760NC": "JBL Tune 760NC",
+      "Sony WH-CH520": "Sony WH-CH520",
+      "Sony WH-1000XM5": "Sony WH-1000XM5"
+    }
+  }
+}

@@ -1,0 +1,402 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mobile-First Responsive Enhancements */
+@layer components {
+
+  /* Extra Small Breakpoint */
+  .xs\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Text Clamp Utilities */
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Touch-Friendly Interactions */
+  .touch-manipulation {
+    touch-action: manipulation;
+  }
+
+  /* Mobile Navigation Improvements */
+  .mobile-nav-spacing {
+    @apply pt-16 sm:pt-20 lg:pt-24;
+  }
+
+  /* Responsive Typography */
+  .hero-title {
+    @apply text-2xl sm:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl;
+  }
+
+  .hero-subtitle {
+    @apply text-sm sm:text-base lg:text-lg xl:text-xl 2xl:text-2xl;
+  }
+
+  /* Card Hover States */
+  .product-card {
+    @apply transition-all duration-300 hover:shadow-lg hover:scale-105 active:scale-95;
+  }
+
+  /* Mobile Button Improvements */
+  .mobile-btn {
+    @apply min-h-[44px] text-base font-medium rounded-lg transition-all duration-200 active:scale-95;
+  }
+
+  /* Responsive Spacing */
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-12;
+  }
+
+  /* Container Improvements */
+  .responsive-container {
+    @apply w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+/* Media Queries for Fine-Tuned Mobile Control */
+@media (max-width: 640px) {
+
+  /* Small mobile optimizations */
+  .hero-title {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(0.875rem, 3vw, 1rem);
+  }
+
+  /* Prevent horizontal scroll on small screens */
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 480px) {
+
+  /* Extra small mobile optimizations */
+  .card-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
+  .footer-section {
+    @apply text-center;
+  }
+}
+
+
+body {
+  color: rgb(var(--foreground-rgb));
+  /* background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb)); */
+}
+
+* {
+  @apply font-urbanist
+}
+
+.container {
+  @apply md:max-w-[1024px] max-w-[600px] px-4 md:px-0 m-auto
+}
+
+.logo {
+  @apply font-urbanist font-black text-2xl
+}
+
+.cart-icon {
+  @apply relative text-[25px]
+}
+
+.cart-item-qty {
+  @apply absolute text-[12px] top-0 right-[-5px] bg-red-500 w-[18px] h-[18px] rounded-3xl text-center text-white font-urbanist font-black
+}
+
+.hero-section {
+  @apply w-full md:h-[450px] h-[200px] flex items-center
+}
+
+.hero-contianer {
+  @apply h-full md:max-w-[1024px] max-w-[600px] m-auto flex justify-center items-center relative px-4 md:px-0
+}
+
+.hero-airpods {
+  @apply absolute md:mt-[300px] mt-[150px]
+}
+
+/* NEW PRODUCT DETAILS STARTS */
+.product-details-section {
+  @apply w-full md:py-16;
+}
+
+.product-details-container {
+  @apply gap-8 md:max-w-[1024px] m-auto max-w-[600px] px-4 md:px-0 grid md:grid-cols-2 grid-cols-1;
+}
+
+.small-images-container {
+  @apply flex gap-[5px] justify-center;
+}
+
+.quantity-desc {
+  @apply p-[6px] flex border border-black;
+}
+
+.quantity-desc span {
+  @apply text-[16px] cursor-pointer;
+  padding: 6px 12px;
+}
+
+.quantity-desc .num {
+  @apply text-[20px];
+}
+
+.quantity-desc .plus {
+  color: rgb(49, 168, 49);
+}
+
+.quantity-desc .minus {
+  color: red;
+}
+
+.btn {
+  @apply text-black md:w-1/2 p-5 text-xl font-bold w-full border border-4 border-black;
+}
+
+.add-to-cart {
+  @apply hover:bg-black hover:text-white;
+}
+
+/* NEW PRODUCT DETAILS ENDS */
+
+
+.footer-container {
+  @apply overflow-auto max-h-[70vh] bg-[#106EBE] xl:py-5 lg:py-4 md:py-3 sm:py-2 justify-center;
+}
+
+.footer-link-container {
+  opacity: 1;
+  padding: 10px;
+}
+
+.payment-method-img {
+  width: 57.32px;
+  height: 24px;
+}
+
+.news-letter-img {
+  width: 30%;
+  @apply object-contain h-auto;
+}
+
+.news-letter-form {
+  width: 70%;
+  @apply flex flex-col;
+}
+
+.mobile-footer-contacts {
+  width: 153.83px;
+  height: auto;
+}
+
+/*.footer-link-container>*{padding-right: 10px};*/
+
+@media (min-width:1280px) {
+  #footer-logo {
+    min-height: 168.99px;
+    min-width: auto;
+  }
+
+  #hamburger {
+    display: none;
+  }
+
+}
+
+@media (min-width:1024px)and (max-width:1279.99px) {
+  #footer-logo {
+    max-height: 120.99px;
+    min-width: auto;
+  }
+
+  #hamburger {
+    display: none;
+  }
+}
+
+@media (min-width:768px) and (max-width:1023.99px) {
+  #footer-logo {
+    max-height: 90.99px;
+    min-width: auto;
+  }
+
+  #care-div {
+    max-width: 150px;
+  }
+
+  #master {
+    max-width: 35.23px;
+    max-height: auto;
+  }
+
+  #cash_on_delivery {
+    max-width: 35.23px;
+    max-height: auto;
+  }
+
+  #visa {
+    max-width: 35.23px;
+    max-height: auto;
+  }
+
+  #hamburger {
+    display: none;
+  }
+
+  #news-img {
+    width: 220px;
+    height: auto;
+  }
+
+  #news-container {
+    max-height: 240.08px;
+    width: auto;
+  }
+
+  #email {
+    max-height: 33.99px;
+    max-width: 300.14px;
+  }
+
+  #news-btn {
+    max-height: 33.99px;
+    width: auto;
+  }
+
+  #news-topic {
+    max-width: 415.17px;
+  }
+
+  #news-para {
+    max-width: 412.17px;
+  }
+}
+
+
+@media (min-width:640px) and (max-width:767.99px) {
+  #footer-logo {
+    max-height: 60.99px;
+    min-width: auto;
+  }
+
+  #care-div {
+    max-width: 120px;
+  }
+
+  #master {
+    max-width: 30.23px;
+    max-height: 13px;
+  }
+
+  #cash_on_delivery {
+    max-width: 30.23px;
+    max-height: 13px;
+  }
+
+  #visa {
+    max-width: 30.23px;
+    max-height: 13px;
+  }
+
+  #hamburger {
+    display: none;
+  }
+
+  #news-img {
+    width: 190px;
+    height: auto;
+  }
+
+  #news-container {
+    max-height: 200.08px;
+    width: auto;
+  }
+
+  #email {
+    max-height: 28.99px;
+    max-width: 250.14px;
+  }
+
+  #news-btn {
+    max-height: 28.99px;
+    width: 90px;
+  }
+
+  #news-topic {
+    max-width: 352.17px;
+  }
+
+  #news-para {
+    max-width: 352.17px;
+  }
+}
+
+@media (max-width:639.99px) {
+  #hamburger {
+    display: inline;
+  }
+
+  #login {
+    display: none;
+  }
+
+  #signup {
+    display: none;
+  }
+
+  #navbar {
+    @apply justify-center;
+  }
+
+  #cart {
+    @apply fixed top-6 right-5;
+  }
+
+  #master {
+    max-width: 20.23px;
+    max-height: 10px;
+  }
+
+  #cash_on_delivery {
+    max-width: 20.23px;
+    max-height: 10px;
+  }
+
+  #visa {
+    max-width: 20.23px;
+    max-height: 10px;
+  }
+
+  #mobileNewsImg {
+    max-width: 100px;
+    max-height: auto;
+  }
+
+  #news-container {
+    max-height: auto;
+    width: auto;
+  }
+
+  #email {
+    max-height: auto;
+    max-width: auto;
+  }
+}
